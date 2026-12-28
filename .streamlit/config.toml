@@ -1,0 +1,26 @@
+# .streamlit/config.toml
+# Este arquivo gerencia as configurações de interface e tema do Streamlit..
+# Nenhuma credencial ou chave de API deve ser colocada aqui.
+
+[server]
+# Raise the file-upload ceiling above Streamlit's 200 MB default.
+maxUploadSize = 1536
+# Raise the WebSocket message size limit (Tornado default is 200 MB).
+# Without this, uploads > 200 MB fail with HTTP 500 before Python sees the file.
+maxMessageSize = 1536
+
+[theme]
+# Cor primária (afeta botões e estados ativos)
+primaryColor = "#19647E"
+
+# Cor de fundo da área principal
+backgroundColor = "#FFFFFF"
+
+# Cor de fundo da barra lateral e containers
+secondaryBackgroundColor = "#bfdbfe"
+
+# Cor do texto principal — escurecido para maior contraste sobre branco (~14:1)
+textColor = "#0B2A38"
+
+# Fonte do sistema
+font = "sans serif"
